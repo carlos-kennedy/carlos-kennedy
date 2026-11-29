@@ -17,10 +17,7 @@
 </a>
 </div>
 
-<a href="https://github.com/carlos-kennedy" target="_blank">
-<img align="right" height="fit-content" width="300rem" title="Yes it's me" 
-     src="https://raw.githubusercontent.com/gist/carlos-kennedy/6ad03e8e34525d1bb2204c1b5d55bef3/raw/57ce9679f6c7450015a8fb64ff3b277d455ba4a0/githubcard-att.svg"/>
-</a>
+
 <ul>
   <li><p align="left"><img src="https://em-content.zobj.net/source/microsoft-teams/363/sparkling-heart_1f496.png" align="center" height="28rem"> Passionate about learning <strong>programming</strong> and my goal is to use my skills to help and work.</p></li>
   <li><p align="left"><img src="https://em-content.zobj.net/source/microsoft-teams/363/hot-beverage_2615.png" align="center" height="28rem" alt="pinguimAndandoComCafé"><strong> Front-end developer</strong>.</p></li>
