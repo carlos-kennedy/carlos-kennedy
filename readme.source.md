@@ -429,4 +429,4 @@ var categories = [
 
 - 💻 [GitHub](https://github.com/carlos-kennedy)
 - 💼 [LinkedIn](https://linkedin.com/in/carloskennedydev)
-- 🎨 [Portfólio](https://port-new.vercel.app/)
+- 🎨 [Portfólio](https://cark-portfolio.vercel.app/)
